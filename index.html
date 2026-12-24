@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maahi Patel — UI/UX Designer Portfolio</title>
+<meta name="description" content="Maahi Patel is a junior UI/UX and product designer creating simple, intuitive, and meaningful digital experiences.">
+<meta property="og:title" content="Maahi Patel — UI/UX Designer Portfolio">
+<meta property="og:description" content="Maahi Patel is a junior UI/UX and product designer creating simple, intuitive, and meaningful digital experiences.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading">
+<a class="skip" href="#view">Skip to content</a>
+
+<header class="hdr" id="hdr">
+  <a class="wordmark" href="#home" aria-label="Maahi Patel, home">Maahi Patel</a>
+
+  <nav class="hdr-nav" aria-label="Primary">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#work" data-nav="work">Work</a>
+    <a href="#about" data-nav="about">About</a>
+    <a href="#process" data-nav="process">Process</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+
+  <div class="hdr-actions">
+    <button class="hdr-cta btn-solid" type="button" data-open-resume>Resume</button>
+    <button class="hdr-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="hdr-menu-t">Menu</span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-nav" aria-label="Mobile navigation">
+    <a href="#home" data-nav="home"><span class="menu-n">01</span><span class="menu-l">Home</span></a>
+    <a href="#work" data-nav="work"><span class="menu-n">02</span><span class="menu-l">Work</span></a>
+    <a href="#about" data-nav="about"><span class="menu-n">03</span><span class="menu-l">About</span></a>
+    <a href="#process" data-nav="process"><span class="menu-n">04</span><span class="menu-l">Process</span></a>
+    <a href="#contact" data-nav="contact"><span class="menu-n">05</span><span class="menu-l">Contact</span></a>
+  </nav>
+  <div class="menu-foot">
+    <button class="menu-resume-btn" type="button" data-open-resume>View &amp; Download Resume</button>
+    <button class="menu-edit-btn" type="button" data-open-editor>Customize Portfolio</button>
+  </div>
+</div>
+
+<main id="view" tabindex="-1"></main>
+
+<div class="float" id="float" aria-hidden="true"><img alt="" referrerpolicy="no-referrer"></div>
+<div class="cur" id="cur" aria-hidden="true"><span class="cur-b"><span class="cur-t">View</span></span></div>
+<div class="curtain is-cover" id="curtain" aria-hidden="true"><div class="curtain-l" id="curtainL"></div></div>
+
+<div class="modal-backdrop" id="editorBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="editorDrawer" role="dialog" aria-modal="true" aria-labelledby="editorTitle" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <p class="drawer-kicker">Portfolio Studio</p>
+      <h2 id="editorTitle" class="drawer-title">Customize &amp; Upload Work</h2>
+    </div>
+    <button class="icon-btn" type="button" id="editorClose" aria-label="Close editor">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="drawer-tabs" role="tablist">
+    <button class="drawer-tab is-on" type="button" role="tab" data-etab="profile">Profile</button>
+    <button class="drawer-tab" type="button" role="tab" data-etab="projects">Projects</button>
+    <button class="drawer-tab" type="button" role="tab" data-etab="skills">Skills</button>
+    <button class="drawer-tab" type="button" role="tab" data-etab="export">Backup</button>
+  </div>
+  <div class="drawer-body" id="editorBody"></div>
+</aside>
+
+<div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeTitle" aria-hidden="true">
+  <div class="modal-card modal-resume">
+    <div class="modal-head">
+      <div>
+        <p class="drawer-kicker">Editable Resume Template</p>
+        <h2 id="resumeTitle" class="drawer-title">Maahi Patel — Resume</h2>
+      </div>
+      <div class="modal-head-actions">
+        <button class="btn-outline btn-sm" type="button" id="resumePrintBtn">Print / PDF</button>
+        <button class="btn-primary btn-sm" type="button" id="resumeDownloadBtn">Download HTML</button>
+        <button class="icon-btn" type="button" id="resumeClose" aria-label="Close resume preview">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="modal-body" id="resumeBody"></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" aria-hidden="true">
+  <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close image preview">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <p id="lightboxCap" class="lightbox-cap"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="plates.js"></script>
+<script src="media_override.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
