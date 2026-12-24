@@ -172,7 +172,7 @@ const importmapTable = parseImportmaps(htmlInputs);
 
 export default defineConfig({
   appType: 'mpa',
-  base: './',
+  base: ''/Maahi_Portfolio/'',
   plugins: [aisSyncStaticAndImportmapPlugin(importmapTable)],
   optimizeDeps: {
     noDiscovery: true,
